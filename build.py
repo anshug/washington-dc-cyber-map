@@ -170,4 +170,9 @@ for r in confs:
             "SUMMARY:" + esc(r["name"] + (f' ({r["when"]})' if r["when"] else "")), "LOCATION:" + esc(", ".join(x for x in (r["venue"], r["city"]) if x)), "URL:" + r["url"], "TRANSP:TRANSPARENT", "END:VEVENT"]
 ics.append("END:VCALENDAR")
 open("conferences-2027.ics", "w", encoding="utf-8", newline="").write("\r\n".join(map(fold, ics)) + "\r\n")
+# Sitemap for search engines
+SITE = "https://anshug.github.io/washington-dc-cyber-map/"
+day_checked = datetime.strptime(CHECKED, "%d %B %Y").date().isoformat()
+open("sitemap.xml", "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    + "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{day_checked}</lastmod></url>\n" for p in ("", "communities/", "conferences/", "companies/", "service-providers/")) + "</urlset>\n")
 print(len(comms), "communities,", len(officers), "officer entries,", len(confs), "conferences,", len(companies), "companies,", len(services), "service providers;", n)

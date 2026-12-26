@@ -1,0 +1,50 @@
+name: Add an entry
+description: Suggest a community, conference or company in the Washington, DC area
+title: "Add: "
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options:
+        - Community
+        - Conference
+        - Product company
+        - Service provider
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: As it appears on its own website
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Website
+      description: The official page
+    validations:
+      required: true
+  - type: input
+    id: city
+    attributes:
+      label: City
+      description: Where it meets, takes place or has its headquarters
+    validations:
+      required: true
+  - type: input
+    id: linkedin
+    attributes:
+      label: LinkedIn page
+      description: Optional
+    validations:
+      required: false
+  - type: textarea
+    id: proof
+    attributes:
+      label: Public link that supports it
+      description: "A recent event page for a community, or the page that shows the headquarters for a company"
+    validations:
+      required: true
