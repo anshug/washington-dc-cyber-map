@@ -1,4 +1,4 @@
-![Washington DC Cyber Map: security communities, conferences and companies in the Washington, DC area. By Anshu Gupta, with the Tejas, G-CISO and Fixin Security logos.](assets/banner.jpg)
+![Washington DC Cyber Map: security communities, conferences and companies in the Washington, DC area, with an illustration of the US Capitol and the Washington Monument. By Anshu Gupta, with the Tejas, G-CISO and Fixin Security logos.](assets/banner.jpg)
 
 # Washington DC Cyber Map
 
