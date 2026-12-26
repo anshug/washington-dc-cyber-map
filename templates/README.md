@@ -23,11 +23,11 @@ Checked {{CHECKED}}.
 | Unconfirmed | Has a current site or standing schedule, but no recent dated event could be found in public | {{UNCONFIRMED}} |
 | Dormant | No event found for two years or more | {{DORMANT}} |
 
-Each last activity links to its source. Status describes public evidence, not the quality of a community.
+Each last event links to its source, under **Details**. Status describes public evidence, not the quality of a community.
 
 ## Communities
 
-Select **About** under a name for what the community does, when it meets and who can join. Officers are as listed by each community. **†** means the community's site gives no LinkedIn link, so the profile was matched by name and role from a web search. A name with no link means no confident match was found.
+Select **About** under a name for what the community does, when it meets and who can join, and **Details** for its last and next event and any notes. Officers are as listed by each community. **†** means the community's site gives no LinkedIn link, so the profile was matched by name and role from a web search. A name with no link means no confident match was found.
 
 {{MD_COMMUNITIES}}
 

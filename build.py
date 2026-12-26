@@ -52,6 +52,13 @@ def about_md(c):
     """Description, schedule and who can join, folded away so the table stays compact."""
     return (f'<details><summary>About</summary>{E(c["description"])}<br><b>Meets:</b> {E(c["meets"])}'
             f'<br><b>Who:</b> {E(c["who_can_join"])}</details>')
+def activity_md(c):
+    """Month of the last known event, with the event, the next one and the notes folded away."""
+    a = lambda t, u: f'<a href="{E(u)}">{E(t)}</a>' if u else E(t)
+    parts = activity(c, a) if c["last_activity"] or c["next_event"] else []
+    if c["notes"]: parts.append(f'<b>Notes:</b> {E(c["notes"])}')
+    top = f'Last event: {day(c["last_activity"][:7])}' if c["last_activity"] else "No dated event found"
+    return top + (f'<details><summary>Details</summary>{"<br>".join(parts)}</details>' if parts else "")
 def people_md(c):
     t = team[c["id"]]
     if not t: return "None published"
@@ -62,10 +69,10 @@ md = ""
 for s in STATUS:
     rs = [c for c in comms if c["status"] == s]
     if not rs: continue
-    md += f"### {s} ({len(rs)})\n\n| Community | Links | Officers | Last and next activity | Notes |\n|---|---|---|---|---|\n"
+    md += f"### {s} ({len(rs)})\n\n| Community | Links | Officers | Activity and notes |\n|---|---|---|---|\n"
     for c in rs:
         md += "| " + " | ".join([f'**{c["name"]}**<br>{c["region"]}{about_md(c)}', links_md(c),
-            people_md(c), "<br>".join(activity(c, ml)), c["notes"]]) + " |\n"
+            people_md(c), activity_md(c)]) + " |\n"
     md += "\n"
 cmd = "| Conference | Dates | City | CFP | About |\n|---|---|---|---|---|\n"
 for r in confs:
