@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Washington DC Security Communities: chapters, meetups and officers</title>
+<meta name="description" content="{{COUNT}} cybersecurity and privacy communities in the Washington, DC area, with officers, LinkedIn pages, meetup links and last known activity.">
+<link rel="canonical" href="https://anshug.github.io/washington-dc-cyber-map/communities/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Washington DC Cyber Map">
+<meta property="og:title" content="Washington DC Security Communities">
+<meta property="og:description" content="{{COUNT}} cybersecurity and privacy communities in the Washington, DC area, with officers, LinkedIn pages, meetup links and last known activity.">
+<meta property="og:url" content="https://anshug.github.io/washington-dc-cyber-map/communities/">
+<meta property="og:image" content="https://anshug.github.io/washington-dc-cyber-map/assets/link-preview-1200x600.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Washington DC Cyber Map by Anshu Gupta">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#120405">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23C81A11'/%3E%3Cpath d='M16 26s-8-8-8-13a8 8 0 0 1 16 0c0 5-8 13-8 13zM16 10v6' fill='none' stroke='%23fff' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Washington DC Security Communities", "description": "Cybersecurity and privacy communities in the Washington, DC area, with officers, links and last known activity.", "url": "https://anshug.github.io/washington-dc-cyber-map/communities/", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "spatialCoverage": "Washington, DC metropolitan area", "creator": {"@type": "Person", "name": "Anshu Gupta", "url": "https://www.linkedin.com/in/fromanshu/"}, "sameAs": "https://github.com/anshug/washington-dc-cyber-map", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://anshug.github.io/washington-dc-cyber-map/communities.csv"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://anshug.github.io/washington-dc-cyber-map/officers.csv"}]}</script>
+</head>
+<body>
+<header class="hero sec"><div class="w">
+<nav aria-label="Site"><a href="../">Home</a><a href="../communities/" aria-current=page>Communities</a><a href="../conferences/">Conferences</a><a href="../companies/">Companies</a><a href="../service-providers/">Services</a><a href="https://www.tejascybernetwork.com">Tejas</a><a href="https://github.com/anshug/washington-dc-cyber-map">GitHub</a></nav>
+<div class="top"><div>
+<h1>Washington DC Security Communities</h1>
+<p class="lead">{{COUNT}} local chapters, meetups and hacker groups: who runs them, where they meet and which are active.</p>
+<p class="meta">Checked {{CHECKED}}. Free to use under CC BY 4.0.</p>
+</div>
+<div class="by"><a class="who" href="https://www.linkedin.com/in/fromanshu/"><img src="../assets/headshot.jpg" width="210" height="210" alt="">Anshu Gupta</a></div>
+</div></div></header>
+
+<div class="dark"><div class="w dates">
+<h2>Which ones are actually active?</h2>
+<dl>
+<div><dt><b>{{ACTIVE}}</b>Active</dt><dd>A dated event since September 1, 2026, or one scheduled ahead.</dd></div>
+<div><dt><b>{{QUIET}}</b>Quiet</dt><dd>Last dated event found between January and August 2026.</dd></div>
+<div><dt><b>{{UNCONFIRMED}}</b>Unconfirmed</dt><dd>A current site or standing schedule, but no recent dated event in public.</dd></div>
+<div><dt><b>{{DORMANT}}</b>Dormant</dt><dd>No event found for two years or more.</dd></div>
+</dl>
+</div></div>
+
+<main>
+<div class="w wide" id="list">
+<h2>Find a community</h2>
+<p class="sub">Search by name, city, topic or officer.</p>
+<div class="tools" role="search"><input id="q" type="search" placeholder="Try OWASP, privacy, Reston" aria-label="Search communities">
+<select id="s" aria-label="Status"><option value="">Any status</option><option>Active</option><option>Quiet</option><option>Unconfirmed</option><option>Dormant</option></select>
+<select id="t" aria-label="Type"><option value="">Any type</option>{{TYPES}}</select></div>
+<p class="cnt" id="n" aria-live="polite">{{COUNT}} communities</p>
+<table><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"><col class="c6"><col class="c7"><col class="c8"></colgroup>
+<thead><tr><th scope="col">Community</th><th scope="col">Status</th><th scope="col">Description</th><th scope="col">Website</th><th scope="col">LinkedIn</th><th scope="col">Events</th><th scope="col">Officers</th><th scope="col">Notes</th></tr></thead>
+<tbody>
+{{ROWS}}
+</tbody></table>
+<p class="key">Officers are as listed by each community. † means the community's site gives no LinkedIn link, so the profile was matched by name and role from a web search. A name with no link means no confident match was found.</p>
+</div>
+</main>
+
+<footer class="hero"><div class="w foot">
+<div><h2>Curated by Anshu Gupta</h2>
+<p>Founder and CISO, Fixin Security. Founder of <a href="https://www.tejascybernetwork.com">Tejas Cyber Network</a>.</p>
+<p>If it helps you, <a href="https://github.com/anshug/washington-dc-cyber-map">star the repo</a> so other security people can find it.</p>
+<p>Copyright 2026 Anshu Gupta. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Provided as is, without warranty.</p></div>
+<div class="links"><h3>Join the communities</h3><ul>
+<li><a href="https://www.tejascybernetwork.com">Join Tejas</a></li>
+<li><a href="https://www.gciso.com/#apply">Join G-CISO: request an invitation</a></li>
+</ul></div>
+<div class="links"><h3>Follow on LinkedIn</h3><ul>
+<li><a href="https://www.linkedin.com/company/tejas-cyber-network/">Tejas</a></li>
+<li><a href="https://www.linkedin.com/company/gciso/">G-CISO</a></li>
+<li><a href="https://www.linkedin.com/company/fixin-security/">Fixin Security</a></li>
+<li><a href="https://www.linkedin.com/in/fromanshu/">Anshu Gupta</a></li>
+</ul></div>
+<div class="links"><h3>More</h3><ul>
+<li><a href="https://anshug.github.io/bay-area-cyber-map/">Bay Area Cyber Map</a></li>
+<li><a href="https://anshug.github.io/nyc-cyber-map/">NYC Cyber Map</a></li>
+<li><a href="https://anshug.github.io/boston-cyber-map/">Boston Cyber Map</a></li>
+<li><a href="https://anshug.github.io/global-cybersecurity-conferences/">Global Cybersecurity Conferences 2027</a></li>
+<li><a href="https://anshug.github.io/pqc-migration-kit/">PQC Migration Kit</a></li>
+<li><a href="https://www.anshugupta.com">anshugupta.com</a></li>
+<li><a href="https://www.fixinsecurity.com">fixinsecurity.com</a></li>
+</ul></div>
+</div></footer>
+<script>
+(function(){var q=document.getElementById("q"),s=document.getElementById("s"),t=document.getElementById("t"),n=document.getElementById("n"),r=[].slice.call(document.querySelectorAll("tbody tr"));
+function f(){var w=q.value.toLowerCase().split(/\s+/).filter(Boolean),c=0;r.forEach(function(x){var ok=(!s.value||x.dataset.s===s.value)&&(!t.value||x.dataset.t===t.value)&&w.every(function(k){return x.dataset.q.indexOf(k)>=0});x.hidden=!ok;if(ok)c++});
+n.textContent=c?c+(c===1?" community":" communities"):"No matches. Try a shorter search or clear the filters."}
+[q,s,t].forEach(function(e){e.addEventListener("input",f)})})();
+</script>
+</body>
+</html>

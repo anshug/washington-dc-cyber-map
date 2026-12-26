@@ -1,0 +1,153 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//anshug//washington-dc-cyber-map//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Washington DC Security Conferences 2027
+BEGIN:VEVENT
+UID:sans-cyber-threat-intelligence-summit-and-osint-summit-2027@washington
+ -dc-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270209
+SUMMARY:SANS Cyber Threat Intelligence Summit and OSINT Summit
+LOCATION:The Westin Alexandria Old Town\, Alexandria\, VA
+URL:https://www.sans.org/cyber-security-training-events/cyber-threat-intel
+ ligence-summit-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aci-cybersecurity-ai-governance-and-digital-risk-2027@washington-dc-cy
+ ber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270204
+SUMMARY:ACI Cybersecurity\, AI Governance and Digital Risk
+LOCATION:District of Columbia Bar\, Washington\, DC
+URL:https://www.americanconference.com/cybersecurity-law/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:districtcon-year-2-2027@washington-dc-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+SUMMARY:DistrictCon Year 2
+LOCATION:Capital Hilton\, Washington\, DC
+URL:https://www.districtcon.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:futurecon-baltimore-2027@washington-dc-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:FutureCon Baltimore
+LOCATION:BWI Airport Marriott\, Linthicum\, MD
+URL:https://www.futureconevents.com/events/baltimore-md-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:billington-state-and-local-cybersecurity-summit-2027@washington-dc-cyb
+ er-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Billington State and Local CyberSecurity Summit
+LOCATION:National Harbor\, MD
+URL:https://statelocal.billingtoncybersummit.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-official-cybersecurity-summit-dc-metro-spring-2027@washington-dc-c
+ yber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:The Official Cybersecurity Summit: DC Metro (spring)
+LOCATION:The Ritz-Carlton\, Tysons Corner\, McLean\, VA
+URL:https://cybersecuritysummit.com/summits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iapp-global-summit-2027@washington-dc-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270325
+SUMMARY:IAPP Global Summit
+LOCATION:Washington\, DC
+URL:https://iapp.org/conference/iapp-global-summit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cybersecurity-stronger-together-2027@washington-dc-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Cybersecurity\, Stronger Together
+LOCATION:The George Washington University\, Washington\, DC
+URL:https://cyberconference.cps.gwu.edu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bsidescharm-2027@washington-dc-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270426
+SUMMARY:BSidesCharm
+LOCATION:Sheraton Baltimore North\, Towson\, MD
+URL:https://bsidescharm.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afcea-technet-cyber-2027@washington-dc-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:AFCEA TechNet Cyber
+LOCATION:Baltimore\, MD
+URL:https://events.afcea.org/afceacyber27/Public/enter.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sans-dfir-summit-2027@washington-dc-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270831
+SUMMARY:SANS DFIR Summit
+LOCATION:Westin DC Downtown\, Washington\, DC
+URL:https://www.sans.org/cyber-security-training-events/digital-forensics-
+ summit-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:billington-cybersecurity-summit-2027@washington-dc-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:Billington CyberSecurity Summit
+LOCATION:Walter E. Washington Convention Center\, Washington\, DC
+URL:https://billingtoncybersummit.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-official-cybersecurity-summit-dc-metro-fall-2027@washington-dc-cyb
+ er-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:The Official Cybersecurity Summit: DC Metro (fall)
+LOCATION:Venue to be announced\, DC Metro
+URL:https://cybersecuritysummit.com/summits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isc2-security-congress-2027@washington-dc-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271014
+SUMMARY:ISC2 Security Congress
+LOCATION:Gaylord National Resort\, National Harbor\, MD
+URL:https://www.isc2.org/congress
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
