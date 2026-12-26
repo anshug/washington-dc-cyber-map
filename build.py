@@ -75,8 +75,8 @@ def co_md(f):
     out = ""
     for k in sorted({c["category"] for c in f}):
         rs = [c for c in f if c["category"] == k]
-        out += f"**{k} ({len(rs)})**\n\n| Company | City | LinkedIn | Notes |\n|---|---|---|---|\n"
-        out += "".join(f'| [{c["name"]}]({c["website"]}) | [{c["city"]}]({c["hq_source"]}) | {ml("LinkedIn", c["linkedin"]) if c["linkedin"] else "-"} | {c["notes"] or "-"} |\n' for c in rs) + "\n"
+        out += f"**{k} ({len(rs)})**\n\n| Company | City | LinkedIn |\n|---|---|---|\n"
+        out += "".join(f'| [{c["name"]}]({c["website"]}) | [{c["city"]}]({c["hq_source"]}) | {ml("LinkedIn", c["linkedin"]) if c["linkedin"] else "-"} |\n' for c in rs) + "\n"
     return out.rstrip()
 
 # Web page

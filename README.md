@@ -98,55 +98,55 @@ For events elsewhere, see [Global Cybersecurity Conferences 2027](https://github
 
 **Data security and privacy (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Enveil](https://www.enveil.com) | [Washington, DC metro area](https://www.enveil.com/about-us/) | [LinkedIn](https://www.linkedin.com/company/enveil/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Enveil](https://www.enveil.com) | [Washington, DC metro area](https://www.enveil.com/about-us/) | [LinkedIn](https://www.linkedin.com/company/enveil/) |
 
 **Email security (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Sublime Security](https://sublime.security) | [Washington, DC](https://sublime.security/privacy) | [LinkedIn](https://www.linkedin.com/company/sublime-security/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Sublime Security](https://sublime.security) | [Washington, DC](https://sublime.security/privacy) | [LinkedIn](https://www.linkedin.com/company/sublime-security/) |
 
 **Governance, risk and compliance (3)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [interos.ai](https://interos.ai) | [Arlington, VA](https://interos.ai/contact) | [LinkedIn](https://www.linkedin.com/company/interos-ai/) | - |
-| [RegScale](https://regscale.com) | [McLean, VA](https://regscale.com/contact) | [LinkedIn](https://www.linkedin.com/company/regscale/) | - |
-| [Telos](https://www.telos.com) | [Ashburn, VA](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320121&type=10-K) | [LinkedIn](https://www.linkedin.com/company/telos-corporation/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [interos.ai](https://interos.ai) | [Arlington, VA](https://interos.ai/contact) | [LinkedIn](https://www.linkedin.com/company/interos-ai/) |
+| [RegScale](https://regscale.com) | [McLean, VA](https://regscale.com/contact) | [LinkedIn](https://www.linkedin.com/company/regscale/) |
+| [Telos](https://www.telos.com) | [Ashburn, VA](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320121&type=10-K) | [LinkedIn](https://www.linkedin.com/company/telos-corporation/) |
 
 **Identity and access (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Corsha](https://corsha.com) | [Vienna, VA](https://corsha.com/contact) | [LinkedIn](https://www.linkedin.com/company/corsha/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Corsha](https://corsha.com) | [Vienna, VA](https://corsha.com/contact) | [LinkedIn](https://www.linkedin.com/company/corsha/) |
 
 **Industrial and device security (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Shift5](https://shift5.io) | [Arlington, VA](https://shift5.io/contact) | [LinkedIn](https://www.linkedin.com/company/shift5/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Shift5](https://shift5.io) | [Arlington, VA](https://shift5.io/contact) | [LinkedIn](https://www.linkedin.com/company/shift5/) |
 
 **Managed detection and response (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Huntress](https://huntress.com) | [Columbia, MD](https://huntress.com/contact) | [LinkedIn](https://www.linkedin.com/company/huntress-labs/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Huntress](https://huntress.com) | [Columbia, MD](https://huntress.com/contact) | [LinkedIn](https://www.linkedin.com/company/huntress-labs/) |
 
 **Threat intelligence (3)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Flashpoint](https://flashpoint.io) | [Washington, DC](https://flashpoint.io/contact) | [LinkedIn](https://www.linkedin.com/company/flashpoint-intel/) | - |
-| [GreyNoise](https://greynoise.io) | [Washington, DC](https://greynoise.io/contact) | [LinkedIn](https://www.linkedin.com/company/greynoise/) | - |
-| [Silent Push](https://silentpush.com) | [Reston, VA](https://silentpush.com/contact) | [LinkedIn](https://www.linkedin.com/company/silent-push/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Flashpoint](https://flashpoint.io) | [Washington, DC](https://flashpoint.io/contact) | [LinkedIn](https://www.linkedin.com/company/flashpoint-intel/) |
+| [GreyNoise](https://greynoise.io) | [Washington, DC](https://greynoise.io/contact) | [LinkedIn](https://www.linkedin.com/company/greynoise/) |
+| [Silent Push](https://silentpush.com) | [Reston, VA](https://silentpush.com/contact) | [LinkedIn](https://www.linkedin.com/company/silent-push/) |
 
 **Vulnerability and exposure management (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Tenable](https://www.tenable.com) | [Columbia, MD](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001660280&type=10-K) | [LinkedIn](https://www.linkedin.com/company/tenableinc/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Tenable](https://www.tenable.com) | [Columbia, MD](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001660280&type=10-K) | [LinkedIn](https://www.linkedin.com/company/tenableinc/) |
 
 ## Service providers with headquarters in the Washington, DC area
 
@@ -154,35 +154,35 @@ Fixin Security is run by Anshu Gupta, who curates this list.
 
 **Audit and compliance (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [InterSec](https://intersecinc.com) | [Herndon, VA](https://intersecinc.com/contact) | [LinkedIn](https://www.linkedin.com/company/intersecinc/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [InterSec](https://intersecinc.com) | [Herndon, VA](https://intersecinc.com/contact) | [LinkedIn](https://www.linkedin.com/company/intersecinc/) |
 
 **Investigations and threat intelligence (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Nisos](https://nisos.com) | [Arlington, VA](https://nisos.com/contact) | [LinkedIn](https://www.linkedin.com/company/nisos/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Nisos](https://nisos.com) | [Arlington, VA](https://nisos.com/contact) | [LinkedIn](https://www.linkedin.com/company/nisos/) |
 
 **Managed security (2)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Expel](https://expel.com) | [Herndon, VA](https://expel.com/contact) | [LinkedIn](https://www.linkedin.com/company/expel/) | - |
-| [UltraViolet Cyber](https://uvcyber.com) | [McLean, VA](https://uvcyber.com/contact) | [LinkedIn](https://www.linkedin.com/company/uvcyber/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Expel](https://expel.com) | [Herndon, VA](https://expel.com/contact) | [LinkedIn](https://www.linkedin.com/company/expel/) |
+| [UltraViolet Cyber](https://uvcyber.com) | [McLean, VA](https://uvcyber.com/contact) | [LinkedIn](https://www.linkedin.com/company/uvcyber/) |
 
 **Penetration testing and application security (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [SpecterOps](https://specterops.io) | [Alexandria, VA](https://specterops.io/contact) | [LinkedIn](https://www.linkedin.com/company/specterops/) | Also makes BloodHound Enterprise |
+| Company | City | LinkedIn |
+|---|---|---|
+| [SpecterOps](https://specterops.io) | [Alexandria, VA](https://specterops.io/contact) | [LinkedIn](https://www.linkedin.com/company/specterops/) |
 
 **Security consulting (2)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Booz Allen Hamilton](https://www.boozallen.com) | [McLean, VA](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001443646&type=10-K) | [LinkedIn](https://www.linkedin.com/company/booz-allen-hamilton/) | - |
-| [GuidePoint Security](https://guidepointsecurity.com) | [Reston, VA](https://guidepointsecurity.com/contact) | [LinkedIn](https://www.linkedin.com/company/guidepointsec/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Booz Allen Hamilton](https://www.boozallen.com) | [McLean, VA](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001443646&type=10-K) | [LinkedIn](https://www.linkedin.com/company/booz-allen-hamilton/) |
+| [GuidePoint Security](https://guidepointsecurity.com) | [Reston, VA](https://guidepointsecurity.com/contact) | [LinkedIn](https://www.linkedin.com/company/guidepointsec/) |
 
 ## Other city maps
 
