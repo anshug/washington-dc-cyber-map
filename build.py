@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
 """Rebuild README.md, the web pages and conferences-2027.ics from the CSV files.
 
-Usage: python3 build.py "25 December 2026"   (the date shown as "Checked")
+Usage: python3 build.py                      rebuild, keeping the "Checked" date
+       python3 build.py "25 December 2026"   rebuild after checking every community on that date
+
+Each community's status is worked out from last_activity and the "Checked" date,
+then saved in communities.csv, so there is no need to edit it by hand.
 """
 import csv, html, os, re, sys
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 
-CHECKED = sys.argv[1] if len(sys.argv) > 1 else date.today().strftime("%d %B %Y").lstrip("0")
+CHECKED = sys.argv[1] if len(sys.argv) > 1 else re.search(r"^Checked (.+)\.$", open("README.md", encoding="utf-8").read(), re.M).group(1)
 read = lambda f: list(csv.DictReader(open(f, encoding="utf-8")))
 comms, officers, confs = read("communities.csv"), read("officers.csv"), read("conferences.csv")
 E = html.escape
@@ -14,7 +18,22 @@ MON = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 STATUS = ["Active", "Quiet", "Unconfirmed", "Dormant"]
 ids = [c["id"] for c in comms]
 assert len(ids) == len(set(ids)) and all(o["community_id"] in ids for o in officers)
-assert all(c["status"] in STATUS for c in comms)
+
+def months_before(d, k):
+    y, m = divmod(d.year * 12 + d.month - 1 - k, 12)
+    return date(y, m + 1, min(d.day, 28))
+
+def status(last, checked):
+    """Active: event in the last 4 months. Quiet: 4 to 12 months ago. Dormant: over 2 years ago. Otherwise Unconfirmed."""
+    if not last: return "Unconfirmed"
+    d = date.fromisoformat(last if len(last) == 10 else last + "-28")
+    return ("Active" if d >= months_before(checked, 4) else "Quiet" if d >= months_before(checked, 12)
+            else "Unconfirmed" if d >= months_before(checked, 24) else "Dormant")
+
+for c in comms: c["status"] = status(c["last_activity"], datetime.strptime(CHECKED, "%d %B %Y").date())
+with open("communities.csv", "w", encoding="utf-8", newline="") as f:
+    w = csv.DictWriter(f, list(comms[0]), lineterminator='\r\n')
+    w.writeheader(); w.writerows(comms)
 comms.sort(key=lambda c: STATUS.index(c["status"]))
 team = {i: [o for o in officers if o["community_id"] == i] for i in ids}
 
@@ -32,7 +51,6 @@ def activity(c, link):
     out = []
     if c["last_activity"]: out.append(f'{day(c["last_activity"])}: ' + link(c["last_event"], c["last_event_url"]))
     else: out.append("No dated event found")
-    if c["next_event"]: out.append("Next: " + link(c["next_event"], c["next_event_url"]))
     return out
 
 companies, services = read("companies.csv"), read("service-providers.csv")
@@ -53,9 +71,9 @@ def about_md(c):
     return (f'<details><summary>About</summary>{E(c["description"])}<br><b>Meets:</b> {E(c["meets"])}'
             f'<br><b>Who:</b> {E(c["who_can_join"])}</details>')
 def activity_md(c):
-    """Month of the last known event, with the event, the next one and the notes folded away."""
+    """Month of the last known event, with the event and the notes folded away."""
     a = lambda t, u: f'<a href="{E(u)}">{E(t)}</a>' if u else E(t)
-    parts = activity(c, a) if c["last_activity"] or c["next_event"] else []
+    parts = activity(c, a) if c["last_activity"] else []
     if c["notes"]: parts.append(f'<b>Notes:</b> {E(c["notes"])}')
     top = f'Last event: {day(c["last_activity"][:7])}' if c["last_activity"] else "No dated event found"
     return top + (f'<details><summary>Details</summary>{"<br>".join(parts)}</details>' if parts else "")
