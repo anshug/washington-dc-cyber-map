@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild README.md, the web pages and conferences-2027.ics from the CSV files.
+"""Rebuild README.md, the web pages, llms.txt and conferences-2027.ics from the CSV files.
 
 Usage: python3 build.py                      rebuild, keeping the "Checked" date
        python3 build.py "25 December 2026"   rebuild after checking every community on that date
@@ -175,4 +175,44 @@ SITE = "https://anshug.github.io/washington-dc-cyber-map/"
 day_checked = datetime.strptime(CHECKED, "%d %B %Y").date().isoformat()
 open("sitemap.xml", "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{day_checked}</lastmod></url>\n" for p in ("", "communities/", "conferences/", "companies/", "service-providers/")) + "</urlset>\n")
+# llms.txt: a plain summary of the site for AI assistants
+CITY = "Washington DC"
+item = lambda name, url, *more: f"- [{name}]({url})" + (": " + ", ".join(x for x in more if x) if any(more) else "")
+open("llms.txt", "w", encoding="utf-8").write(f"""# {CITY} Cyber Map
+
+> A free, open directory of the {CITY} cybersecurity ecosystem by Anshu Gupta: {len(comms)} security communities with organizers and activity status, {len(confs)} security conferences, {len(companies)} cybersecurity product companies and {len(services)} service providers. Communities last checked {CHECKED}. Licensed under CC BY 4.0, attribution to Anshu Gupta required.
+
+## Pages
+
+- [Home]({SITE}): Overview of the map.
+- [Communities]({SITE}communities/): Security communities, their organizers, links and most recent event found.
+- [Conferences]({SITE}conferences/): Security conferences in 2027. [Calendar file]({SITE}conferences-2027.ics)
+- [Companies]({SITE}companies/): Cybersecurity product companies headquartered in the area.
+- [Service Providers]({SITE}service-providers/): Security service providers headquartered in the area.
+
+## Data
+
+- [communities.csv]({SITE}communities.csv), [officers.csv]({SITE}officers.csv), [conferences.csv]({SITE}conferences.csv), [companies.csv]({SITE}companies.csv), [service-providers.csv]({SITE}service-providers.csv)
+- [Source on GitHub](https://github.com/anshug/washington-dc-cyber-map)
+
+## Communities
+
+""" + "\n".join(item(c["name"], c["website"] or c["last_event_url"], "status " + c["status"]) if c["website"] or c["last_event_url"] else f'- {c["name"]}: status {c["status"]}' for c in comms) + """
+
+## Conferences
+
+""" + "\n".join(item(r["name"], r["url"], when(r), r["city"]) for r in confs) + """
+
+## Companies
+
+""" + "\n".join(item(c["name"], c["website"], c["category"], c["city"]) for c in companies) + """
+
+## Service Providers
+
+""" + "\n".join(item(c["name"], c["website"], c["category"], c["city"]) for c in services) + """
+
+## Related
+
+- [Bay Area Cyber Map](https://anshug.github.io/bay-area-cyber-map/)\n- [New York City Cyber Map](https://anshug.github.io/nyc-cyber-map/)\n- [Boston Cyber Map](https://anshug.github.io/boston-cyber-map/)\n- [Anshu Gupta](https://www.anshugupta.com/)
+""")
 print(len(comms), "communities,", len(officers), "officer entries,", len(confs), "conferences,", len(companies), "companies,", len(services), "service providers;", n)

@@ -1,0 +1,93 @@
+# Washington DC Cyber Map
+
+> A free, open directory of the Washington DC cybersecurity ecosystem by Anshu Gupta: 22 security communities with organizers and activity status, 17 security conferences, 12 cybersecurity product companies and 7 service providers. Communities last checked 25 December 2026. Licensed under CC BY 4.0, attribution to Anshu Gupta required.
+
+## Pages
+
+- [Home](https://anshug.github.io/washington-dc-cyber-map/): Overview of the map.
+- [Communities](https://anshug.github.io/washington-dc-cyber-map/communities/): Security communities, their organizers, links and most recent event found.
+- [Conferences](https://anshug.github.io/washington-dc-cyber-map/conferences/): Security conferences in 2027. [Calendar file](https://anshug.github.io/washington-dc-cyber-map/conferences-2027.ics)
+- [Companies](https://anshug.github.io/washington-dc-cyber-map/companies/): Cybersecurity product companies headquartered in the area.
+- [Service Providers](https://anshug.github.io/washington-dc-cyber-map/service-providers/): Security service providers headquartered in the area.
+
+## Data
+
+- [communities.csv](https://anshug.github.io/washington-dc-cyber-map/communities.csv), [officers.csv](https://anshug.github.io/washington-dc-cyber-map/officers.csv), [conferences.csv](https://anshug.github.io/washington-dc-cyber-map/conferences.csv), [companies.csv](https://anshug.github.io/washington-dc-cyber-map/companies.csv), [service-providers.csv](https://anshug.github.io/washington-dc-cyber-map/service-providers.csv)
+- [Source on GitHub](https://github.com/anshug/washington-dc-cyber-map)
+
+## Communities
+
+- [ISSA Northern Virginia Chapter (ISSA-NOVA)](https://www.issa-nova.org/): status Active
+- [ISC2 Northern Virginia Chapter](https://www.isc2nova.org/): status Active
+- [ISC2 National Capital Region Chapter](https://isc2-national-chapter-region.wildapricot.org/): status Active
+- [ISACA Greater Washington, D.C. Chapter](https://isaca-gwdc.org/): status Active
+- [OWASP Northern Virginia Chapter](https://owasp.org/chapters/northern-virginia): status Active
+- [NoVA Hackers](https://novahackers.com/): status Active
+- [NoVABeerSec](https://www.meetup.com/nova-beer-sec/): status Active
+- [Loudoun CyberTech](https://www.meetup.com/loudoun-cybertech/): status Active
+- [Cover6 Community](https://www.meetup.com/cover6community/): status Active
+- [TOOOL DC](https://www.meetup.com/toool-east-coast/): status Active
+- [Women's Society of Cyberjutsu, DC, Maryland and Virginia](https://womenscyberjutsu.org/page/chapters): status Active
+- [ISSA Central Maryland Chapter](https://issa-centralmd.org/): status Active
+- [ISACA Central Maryland Chapter](https://engage.isaca.org/centralmarylandchapter/home): status Active
+- [DC443 (DEF CON Group 443)](https://www.unallocatedspace.org/events/dc443/): status Active
+- [IAPP KnowledgeNet, Washington, D.C.](https://iapp.org/community/iapp-chapters/washington-dc-metro-area): status Active
+- [WiCyS Mid-Atlantic Affiliate](https://www.wicys.org/wicys-mid-atlantic-affiliate/): status Quiet
+- [DC2600](https://www.dc2600.org/): status Quiet
+- [InfraGard National Capital Region](https://infragardncr.org/): status Quiet
+- [OWASP Washington, DC Chapter](https://owasp.org/chapters/washington-dc): status Unconfirmed
+- [ISSA National Capital Chapter (ISSA-DC)](https://issa-dc.org/): status Unconfirmed
+- [HTCIA Mid-Atlantic Chapter](https://www.htcia.org/mid_atlantic/): status Unconfirmed
+- [Cloud Security Alliance, Washington DC Metro Area Chapter](https://cloudsecurityalliance.org/chapters/washington-dc-chapter): status Unconfirmed
+
+## Conferences
+
+- [SANS Cyber Threat Intelligence Summit and OSINT Summit](https://www.sans.org/cyber-security-training-events/cyber-threat-intelligence-summit-2027): Feb 1-8, 2027, Alexandria, VA
+- [ACI Cybersecurity, AI Governance and Digital Risk](https://www.americanconference.com/cybersecurity-law/): Feb 2-3, 2027, Washington, DC
+- [DistrictCon Year 2](https://www.districtcon.org/): Feb 6-7, 2027, Washington, DC
+- [FutureCon Baltimore](https://www.futureconevents.com/events/baltimore-md-2027): Feb 11, 2027, Linthicum, MD
+- [Billington State and Local CyberSecurity Summit](https://statelocal.billingtoncybersummit.com/): Mar 17-19, 2027, National Harbor, MD
+- [The Official Cybersecurity Summit: DC Metro (spring)](https://cybersecuritysummit.com/summits/): Mar 18, 2027, McLean, VA
+- [IAPP Global Summit](https://iapp.org/conference/iapp-global-summit): Mar 21-24, 2027, Washington, DC
+- [Cybersecurity, Stronger Together](https://cyberconference.cps.gwu.edu/): Apr 21, 2027, Washington, DC
+- [BSidesCharm](https://bsidescharm.org/): Apr 24-25, 2027, Towson, MD
+- [AFCEA TechNet Cyber](https://events.afcea.org/afceacyber27/Public/enter.aspx): May 11-13, 2027, Baltimore, MD
+- [SANS DFIR Summit](https://www.sans.org/cyber-security-training-events/digital-forensics-summit-2027): Aug 23-30, 2027, Washington, DC
+- [Billington CyberSecurity Summit](https://billingtoncybersummit.com/): Sep 7-9, 2027, Washington, DC
+- [The Official Cybersecurity Summit: DC Metro (fall)](https://cybersecuritysummit.com/summits/): Oct 1, 2027, DC Metro
+- [ISC2 Security Congress](https://www.isc2.org/congress): Oct 9-13, 2027, National Harbor, MD
+- [Gartner Security and Risk Management Summit](https://www.gartner.com/en/conferences/na/security-risk-management-us): 2027 date not announced, National Harbor, MD
+- [BSides NoVA](https://www.bsidesnova.org/): Usually October; 2027 date not announced, Arlington, VA
+- [Identiverse Washington D.C.](https://events.identiverse.com/washington-dc): 2026 edition was in November; 2027 date not announced, National Harbor, MD
+
+## Companies
+
+- [Corsha](https://corsha.com): Identity and access, Vienna, VA
+- [Enveil](https://www.enveil.com): Data security and privacy, Washington, DC metro area
+- [Flashpoint](https://flashpoint.io): Threat intelligence, Washington, DC
+- [GreyNoise](https://greynoise.io): Threat intelligence, Washington, DC
+- [Huntress](https://huntress.com): Managed detection and response, Columbia, MD
+- [interos.ai](https://interos.ai): Governance, risk and compliance, Arlington, VA
+- [RegScale](https://regscale.com): Governance, risk and compliance, McLean, VA
+- [Shift5](https://shift5.io): Industrial and device security, Arlington, VA
+- [Silent Push](https://silentpush.com): Threat intelligence, Reston, VA
+- [Sublime Security](https://sublime.security): Email security, Washington, DC
+- [Telos](https://www.telos.com): Governance, risk and compliance, Ashburn, VA
+- [Tenable](https://www.tenable.com): Vulnerability and exposure management, Columbia, MD
+
+## Service Providers
+
+- [Booz Allen Hamilton](https://www.boozallen.com): Security consulting, McLean, VA
+- [Expel](https://expel.com): Managed security, Herndon, VA
+- [GuidePoint Security](https://guidepointsecurity.com): Security consulting, Reston, VA
+- [InterSec](https://intersecinc.com): Audit and compliance, Herndon, VA
+- [Nisos](https://nisos.com): Investigations and threat intelligence, Arlington, VA
+- [SpecterOps](https://specterops.io): Penetration testing and application security, Alexandria, VA
+- [UltraViolet Cyber](https://uvcyber.com): Managed security, McLean, VA
+
+## Related
+
+- [Bay Area Cyber Map](https://anshug.github.io/bay-area-cyber-map/)
+- [New York City Cyber Map](https://anshug.github.io/nyc-cyber-map/)
+- [Boston Cyber Map](https://anshug.github.io/boston-cyber-map/)
+- [Anshu Gupta](https://www.anshugupta.com/)
