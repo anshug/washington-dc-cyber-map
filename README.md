@@ -154,35 +154,35 @@ Fixin Security is run by Anshu Gupta, who curates this list.
 
 **Audit and compliance (1)**
 
-| Company | City | LinkedIn |
-|---|---|---|
-| [InterSec](https://intersecinc.com) | [Herndon, VA](https://intersecinc.com/contact) | [LinkedIn](https://www.linkedin.com/company/intersecinc/) |
+| Company | City | LinkedIn | Founders |
+|---|---|---|---|
+| [InterSec](https://intersecinc.com) | [Herndon, VA](https://intersecinc.com/contact) | [LinkedIn](https://www.linkedin.com/company/intersecinc/) | [Anil Varma](https://www.linkedin.com/in/anilpvarma/), Founder and President |
 
 **Investigations and threat intelligence (1)**
 
-| Company | City | LinkedIn |
-|---|---|---|
-| [Nisos](https://nisos.com) | [Arlington, VA](https://nisos.com/contact) | [LinkedIn](https://www.linkedin.com/company/nisos/) |
+| Company | City | LinkedIn | Founders |
+|---|---|---|---|
+| [Nisos](https://nisos.com) | [Arlington, VA](https://nisos.com/contact) | [LinkedIn](https://www.linkedin.com/company/nisos/) | [Justin Zeefe](https://www.linkedin.com/in/zeefe/), Co-Founder<br>[Landon Winkelvoss](https://www.linkedin.com/in/landonwinkelvoss/), Co-Founder |
 
 **Managed security (2)**
 
-| Company | City | LinkedIn |
-|---|---|---|
-| [Expel](https://expel.com) | [Herndon, VA](https://expel.com/contact) | [LinkedIn](https://www.linkedin.com/company/expel/) |
-| [UltraViolet Cyber](https://uvcyber.com) | [McLean, VA](https://uvcyber.com/contact) | [LinkedIn](https://www.linkedin.com/company/uvcyber/) |
+| Company | City | LinkedIn | Founders |
+|---|---|---|---|
+| [Expel](https://expel.com) | [Herndon, VA](https://expel.com/contact) | [LinkedIn](https://www.linkedin.com/company/expel/) | [Dave Merkel](https://www.linkedin.com/in/davemerkel/), Co-Founder and board member<br>[Yanek Korff](https://www.linkedin.com/in/yanek/), Co-Founder and COO<br>[Justin Bajko](https://www.linkedin.com/in/justinbajko/), Co-Founder and Chief Strategy Officer |
+| [UltraViolet Cyber](https://uvcyber.com) | [McLean, VA](https://uvcyber.com/contact) | [LinkedIn](https://www.linkedin.com/company/uvcyber/) | [Srikanth Parepally](https://www.linkedin.com/in/srikanthparepally2025/), Co-Founder and board member |
 
 **Penetration testing and application security (1)**
 
-| Company | City | LinkedIn |
-|---|---|---|
-| [SpecterOps](https://specterops.io) | [Alexandria, VA](https://specterops.io/contact) | [LinkedIn](https://www.linkedin.com/company/specterops/) |
+| Company | City | LinkedIn | Founders |
+|---|---|---|---|
+| [SpecterOps](https://specterops.io) | [Alexandria, VA](https://specterops.io/contact) | [LinkedIn](https://www.linkedin.com/company/specterops/) | [David McGuire](https://www.linkedin.com/in/davidmcguire/), Co-Founder and CEO<br>[Jason Frank](https://www.linkedin.com/in/jasonjfrank/), Co-Founder and COO<br>Raphael Mudge, Co-Founder |
 
 **Security consulting (2)**
 
-| Company | City | LinkedIn |
-|---|---|---|
-| [Booz Allen Hamilton](https://www.boozallen.com) | [McLean, VA](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001443646&type=10-K) | [LinkedIn](https://www.linkedin.com/company/booz-allen-hamilton/) |
-| [GuidePoint Security](https://guidepointsecurity.com) | [Reston, VA](https://guidepointsecurity.com/contact) | [LinkedIn](https://www.linkedin.com/company/guidepointsec/) |
+| Company | City | LinkedIn | Founders |
+|---|---|---|---|
+| [Booz Allen Hamilton](https://www.boozallen.com) | [McLean, VA](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001443646&type=10-K) | [LinkedIn](https://www.linkedin.com/company/booz-allen-hamilton/) | - |
+| [GuidePoint Security](https://guidepointsecurity.com) | [Reston, VA](https://guidepointsecurity.com/contact) | [LinkedIn](https://www.linkedin.com/company/guidepointsec/) | [Michael Volk](https://www.linkedin.com/in/michael-volk-33b12a8/), Founder and Executive Chairman<br>Justin Morehouse, Co-Founder (no longer with the firm) |
 
 ## Other city maps
 
@@ -194,6 +194,7 @@ Fixin Security is run by Anshu Gupta, who curates this list.
 - [officers.csv](officers.csv): one row per officer, with the page the name came from
 - [conferences.csv](conferences.csv): one row per conference
 - [companies.csv](companies.csv) and [service-providers.csv](service-providers.csv): one row per company, with the headquarters source
+- [service-provider-founders.csv](service-provider-founders.csv): one row per founder, with the page the name came from
 - [conferences-2027.ics](https://anshug.github.io/washington-dc-cyber-map/conferences-2027.ics): import into Google Calendar, Outlook or Apple Calendar
 
 ## Add or correct an entry

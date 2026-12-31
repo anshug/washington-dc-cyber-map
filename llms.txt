@@ -12,7 +12,7 @@
 
 ## Data
 
-- [communities.csv](https://anshug.github.io/washington-dc-cyber-map/communities.csv), [officers.csv](https://anshug.github.io/washington-dc-cyber-map/officers.csv), [conferences.csv](https://anshug.github.io/washington-dc-cyber-map/conferences.csv), [companies.csv](https://anshug.github.io/washington-dc-cyber-map/companies.csv), [service-providers.csv](https://anshug.github.io/washington-dc-cyber-map/service-providers.csv)
+- [communities.csv](https://anshug.github.io/washington-dc-cyber-map/communities.csv), [officers.csv](https://anshug.github.io/washington-dc-cyber-map/officers.csv), [conferences.csv](https://anshug.github.io/washington-dc-cyber-map/conferences.csv), [companies.csv](https://anshug.github.io/washington-dc-cyber-map/companies.csv), [service-providers.csv](https://anshug.github.io/washington-dc-cyber-map/service-providers.csv), [service-provider-founders.csv](https://anshug.github.io/washington-dc-cyber-map/service-provider-founders.csv)
 - [Source on GitHub](https://github.com/anshug/washington-dc-cyber-map)
 
 ## Communities
@@ -78,12 +78,12 @@
 ## Service Providers
 
 - [Booz Allen Hamilton](https://www.boozallen.com): Security consulting, McLean, VA
-- [Expel](https://expel.com): Managed security, Herndon, VA
-- [GuidePoint Security](https://guidepointsecurity.com): Security consulting, Reston, VA
-- [InterSec](https://intersecinc.com): Audit and compliance, Herndon, VA
-- [Nisos](https://nisos.com): Investigations and threat intelligence, Arlington, VA
-- [SpecterOps](https://specterops.io): Penetration testing and application security, Alexandria, VA
-- [UltraViolet Cyber](https://uvcyber.com): Managed security, McLean, VA
+- [Expel](https://expel.com): Managed security, Herndon, VA, founded by Dave Merkel and Yanek Korff and Justin Bajko
+- [GuidePoint Security](https://guidepointsecurity.com): Security consulting, Reston, VA, founded by Michael Volk and Justin Morehouse
+- [InterSec](https://intersecinc.com): Audit and compliance, Herndon, VA, founded by Anil Varma
+- [Nisos](https://nisos.com): Investigations and threat intelligence, Arlington, VA, founded by Justin Zeefe and Landon Winkelvoss
+- [SpecterOps](https://specterops.io): Penetration testing and application security, Alexandria, VA, founded by David McGuire and Jason Frank and Raphael Mudge
+- [UltraViolet Cyber](https://uvcyber.com): Managed security, McLean, VA, founded by Srikanth Parepally
 
 ## Related
 

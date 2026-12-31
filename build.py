@@ -57,6 +57,10 @@ companies, services = read("companies.csv"), read("service-providers.csv")
 for f in (companies, services):
     assert len({c["name"].lower() for c in f}) == len(f) and all(c["city"] and c["category"] and c["website"] and c["hq_source"] for c in f)
 
+founders = read("service-provider-founders.csv")
+assert all(p["company"] in {c["name"] for c in services} and p["name"] and p["title"] and p["source"] for p in founders)
+founded = lambda c: [p for p in founders if p["company"] == c["name"]]
+
 # README
 ml = lambda t, u: f"[{t}]({u})" if u else t
 mark = lambda o: "†" if o["linkedin_found_by"] == "search match" else ""
@@ -96,12 +100,13 @@ cmd = "| Conference | Dates | City | CFP | About |\n|---|---|---|---|---|\n"
 for r in confs:
     cmd += f'| [**{r["name"]}**]({r["url"]}) | {when(r)} | {r["city"]} | {ml(r["cfp"], r["cfp_url"]) or "-"} | {r["about"]} |\n'
 
-def co_md(f):
+def person_md_f(p): return f'{ml(p["name"], p["linkedin"])}, {p["title"]}'
+def co_md(f, people=False):
     out = ""
     for k in sorted({c["category"] for c in f}):
         rs = [c for c in f if c["category"] == k]
-        out += f"**{k} ({len(rs)})**\n\n| Company | City | LinkedIn |\n|---|---|---|\n"
-        out += "".join(f'| [{c["name"]}]({c["website"]}) | [{c["city"]}]({c["hq_source"]}) | {ml("LinkedIn", c["linkedin"]) if c["linkedin"] else "-"} |\n' for c in rs) + "\n"
+        out += f"**{k} ({len(rs)})**\n\n| Company | City | LinkedIn |{" Founders |" if people else ""}\n|---|---|---|{"---|" if people else ""}\n"
+        out += "".join(f'| [{c["name"]}]({c["website"]}) | [{c["city"]}]({c["hq_source"]}) | {ml("LinkedIn", c["linkedin"]) if c["linkedin"] else "-"} |{" " + ("<br>".join(person_md_f(p) for p in founded(c)) or "-") + " |" if people else ""}\n' for c in rs) + "\n"
     return out.rstrip()
 
 # Web page
@@ -126,14 +131,15 @@ for c in comms:
         + cell("Website", hl("Website", c["website"]), "ln") + cell("LinkedIn", hl("LinkedIn", c["linkedin"]) if c["linkedin"] else none, "ln")
         + cell("Events", hl(c["events_label"], c["events_url"]) if c["events_url"] else none, "ln")
         + cell("Officers", people_page(c)) + cell("Notes", E(c["notes"])) + "</tr>\n")
-def co_rows(f):
+def co_rows(f, people=False):
     out = ""
     for c in f:
-        q = " ".join(c[k] for k in ("name", "city", "category", "notes")).lower()
+        q = " ".join([c[k] for k in ("name", "city", "category", "notes")] + [p["name"] for p in founded(c) if people]).lower()
         cell = lambda label, body, k="": f'<td data-l="{label}"{f" class={k}" if k else ""}>{body}</td>'
         out += (f'<tr data-s="{E(c["city"])}" data-t="{E(c["category"])}" data-q="{E(q)}"><th scope="row"><span class="nm">{E(c["name"])}</span>'
             + (f'<span class="rg">{E(c["notes"])}</span>' if c["notes"] else "") + "</th>" + cell("City", E(c["city"])) + cell("Category", E(c["category"]))
             + cell("Website", hl("Website", c["website"]), "ln") + cell("LinkedIn", hl("LinkedIn", c["linkedin"]) if c["linkedin"] else '<span class="none">None found</span>', "ln")
+            + (cell("Founders", "<ul>" + "".join(f'<li>{hl(p["name"], p["linkedin"])}, {E(p["title"])}</li>' for p in founded(c)) + "</ul>" if founded(c) else '<span class="none">Not listed</span>') if people else "")
             + cell("Source", hl(c["hq_basis"], c["hq_source"])) + "</tr>\n")
     return out.rstrip()
 co_opts = lambda f, k: "".join(f"<option>{E(x)}</option>" for x in sorted({c[k] for c in f}))
@@ -143,9 +149,9 @@ opts = "".join(f'<option>{E(t)}</option>' for t in sorted({c["type"] for c in co
 n = {s: sum(c["status"] == s for c in comms) for s in STATUS}
 sub = {"MD_COMMUNITIES": md.rstrip(), "MD_CONFERENCES": cmd.rstrip(), "ROWS": rows.rstrip(), "CONFERENCES": crow.rstrip(), "TYPES": opts, "CHECKED": CHECKED,
        "COUNT": len(comms), "ACTIVE": n["Active"], "QUIET": n["Quiet"], "UNCONFIRMED": n["Unconfirmed"], "DORMANT": n["Dormant"], "CONFS": len(confs),
-       "COMPANIES": len(companies), "SERVICES": len(services), "MD_COMPANIES": co_md(companies), "MD_SERVICES": co_md(services),
+       "COMPANIES": len(companies), "SERVICES": len(services), "MD_COMPANIES": co_md(companies), "MD_SERVICES": co_md(services, True),
        "CO_ROWS": co_rows(companies), "CO_TYPES": co_opts(companies, "category"), "CO_CITIES": co_opts(companies, "city"),
-       "SV_ROWS": co_rows(services), "SV_TYPES": co_opts(services, "category"), "SV_CITIES": co_opts(services, "city")}
+       "SV_ROWS": co_rows(services, True), "SV_TYPES": co_opts(services, "category"), "SV_CITIES": co_opts(services, "city")}
 for src, out in (("templates/README.md", "README.md"), ("templates/home.html", "index.html"),
                  ("templates/communities.html", "communities/index.html"), ("templates/conferences.html", "conferences/index.html"),
                  ("templates/companies.html", "companies/index.html"), ("templates/service-providers.html", "service-providers/index.html")):
@@ -192,7 +198,7 @@ open("llms.txt", "w", encoding="utf-8").write(f"""# {CITY} Cyber Map
 
 ## Data
 
-- [communities.csv]({SITE}communities.csv), [officers.csv]({SITE}officers.csv), [conferences.csv]({SITE}conferences.csv), [companies.csv]({SITE}companies.csv), [service-providers.csv]({SITE}service-providers.csv)
+- [communities.csv]({SITE}communities.csv), [officers.csv]({SITE}officers.csv), [conferences.csv]({SITE}conferences.csv), [companies.csv]({SITE}companies.csv), [service-providers.csv]({SITE}service-providers.csv), [service-provider-founders.csv]({SITE}service-provider-founders.csv)
 - [Source on GitHub](https://github.com/anshug/washington-dc-cyber-map)
 
 ## Communities
@@ -209,7 +215,7 @@ open("llms.txt", "w", encoding="utf-8").write(f"""# {CITY} Cyber Map
 
 ## Service Providers
 
-""" + "\n".join(item(c["name"], c["website"], c["category"], c["city"]) for c in services) + """
+""" + "\n".join(item(c["name"], c["website"], c["category"], c["city"], "founded by " + " and ".join(p["name"] for p in founded(c)) if founded(c) else "") for c in services) + """
 
 ## Related
 
